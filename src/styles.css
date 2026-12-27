@@ -17,3 +17,5 @@
   .dish { display:flex; justify-content:space-between; gap:1rem; padding:.9rem 0; border-bottom:1px solid var(--line); }
   footer { text-align:center; padding:2rem; border-top:1px solid var(--line); }
   nav button { font:inherit; color:inherit; background:transparent; border:1px solid currentColor; border-radius:6px; padding:.4rem 1rem; cursor:pointer; }
+  header.sub { min-height:0; padding-bottom:2.5rem; }
+  header.sub nav { margin-bottom:2rem; }
