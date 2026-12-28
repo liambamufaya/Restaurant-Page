@@ -1,2 +1,2 @@
-import {renderHome} from "./home.js";
-renderHome();
+import { renderAbout } from "./about.js";
+renderAbout();
