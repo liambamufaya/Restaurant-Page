@@ -1,7 +1,9 @@
 import "./styles.css";
 
 export function renderAbout(){
-    const content = document.querySelector("#content");
+    const body = document.querySelector("body");
+    const content = document.createElement("div");
+    content.id = "content";
     const header = document.querySelector("header");
     const heading = document.createElement("h1");
     heading.textContent = "About us";
@@ -16,7 +18,6 @@ export function renderAbout(){
     p2.textContent = "Whether it’s a quick lunch or a long family dinner, we want you to feel at home.";
     section.append(h2,p1,p2);
     content.append(section);
-
-
+    body.append(content);
     
 }

@@ -1,7 +1,9 @@
 import "./styles.css"
 
 export function rendermenu(){
-    const content = document.querySelector("#content");
+    const body = document.querySelector("body");
+    const content = document.createElement("div");
+    content.id = "content";
     const ourMH = document.createElement("h1");
     ourMH.textContent = "Our Menu";
     const header = document.querySelector("header");
@@ -103,4 +105,5 @@ export function rendermenu(){
     section3.append(drinksH,div30,div31,div32);
     
     content.append(section1,section2,section3);
+    body.append(content);
 }

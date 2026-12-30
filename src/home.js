@@ -1,12 +1,9 @@
 import "./styles.css"
-export function renderHome(content = "#content"){
-    const div = document.querySelector(content);
-    if (!div) return;
-
-    const h1 = document.createElement("h1");
-    h1.textContent = "Home cooking, served warm";
-
-    const p = document.createElement("p");
-    p.textContent = "Fresh local gredients, generous plates and a table ready for you.";
-    div.append(h1,p);
+export function renderHome(){
+ const h1 = document.createElement("h1");
+ const p = document.createElement("p");
+ h1.textContent = "Home Cooking, served warm";
+ p.textContent = "Fresh local ingredients, plates and a table ready for you";
+ const header = document.querySelector("header");
+ header.append(h1,p)
 }
